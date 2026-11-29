@@ -11,6 +11,13 @@ bike_demand = st.Page(
     url_path="bike-demand",
 )
 
-pg = st.navigation([home, bike_demand])
+bank_marketing = st.Page(
+    "pages/bank_marketing_page.py",
+    title="Bank Marketing Prediction",
+    icon=":material/account_balance:",
+    url_path="bank-marketing",
+)
+
+pg = st.navigation([home, bike_demand, bank_marketing])
 
 pg.run()
