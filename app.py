@@ -18,6 +18,13 @@ bank_marketing = st.Page(
     url_path="bank-marketing",
 )
 
-pg = st.navigation([home, bike_demand, bank_marketing])
+student_performance = st.Page(
+    "pages/student_performance_page.py",
+    title="Student Performance",
+    icon=":material/school:",
+    url_path="student-performance",
+)
+
+pg = st.navigation([home, bike_demand, bank_marketing, student_performance])
 
 pg.run()
